@@ -1,0 +1,48 @@
+.videos
+    list-style: none
+    margin: 0 0 50px
+    padding: 0
+
+    > .video
+        border-top: 1px solid $epsilon
+
+    > .video > .url
+        display: flex
+        gap: 20px
+        padding: 20px 0
+        text-decoration: none
+
+    .thumb
+        flex: none
+        width: 180px
+        height: auto
+        aspect-ratio: 16 / 9
+        object-fit: cover
+        align-self: flex-start
+        background: $epsilon
+
+        @media #{$mobile}
+            width: 110px
+
+    .info
+        min-width: 0
+
+    .title
+        margin: 0
+        font-size: 1.8rem
+        line-height: 1.3
+        font-weight: 500
+        transition: color ease-in-out .2s
+
+    .url:hover .title,
+    .url:focus-visible .title
+        color: $delta
+
+    .meta
+        margin: 4px 0 0
+        font-size: 1.3rem
+
+    .about-video
+        margin: 6px 0 0
+        font-size: 1.5rem
+        line-height: 1.5
