@@ -1,0 +1,40 @@
+---
+layout: page
+title: Short Explanations
+description: Every episode of Short Explanations, a beginner security podcast, on YouTube.
+permalink: /short-explanations/
+---
+{% assign show = site.data.short_explanations %}
+<h1>Short Explanations</h1>
+
+<p>Short Explanations was a beginner security podcast that ran from November 2022 to November 2023. Tom and I took tough security topics and tried to explain them in about thirty minutes. We no longer make new episodes, but you can still watch every one on <a href="https://www.youtube.com/@shortexplanations">YouTube</a>.</p>
+
+<h2>Episodes</h2>
+<ul class="videos">
+    {% for video in show.episodes %}
+        <li class="video">
+            <a class="url" href="https://www.youtube.com/watch?v={{ video.id }}">
+                <img class="thumb" src="https://i.ytimg.com/vi/{{ video.id }}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" referrerpolicy="no-referrer">
+                <div class="info">
+                    <h3 class="title">{{ video.title | escape }}</h3>
+                    <p class="meta"><time datetime="{{ video.date | date: "%Y-%m-%d" }}">{{ video.date | date: "%b %-d, %Y" }}</time> · {{ video.length }}</p>
+                    <p class="about-video">{{ video.about | escape }}</p>
+                </div>
+            </a>
+        </li>
+    {% endfor %}
+</ul>
+
+<h2>Shorts</h2>
+<ul class="videos">
+    {% for video in show.shorts %}
+        <li class="video">
+            <a class="url" href="https://www.youtube.com/shorts/{{ video.id }}">
+                <div class="info">
+                    <h3 class="title">{{ video.title | escape }}</h3>
+                    <p class="meta"><time datetime="{{ video.date | date: "%Y-%m-%d" }}">{{ video.date | date: "%b %-d, %Y" }}</time> · {{ video.length }}</p>
+                </div>
+            </a>
+        </li>
+    {% endfor %}
+</ul>
