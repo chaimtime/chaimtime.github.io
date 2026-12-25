@@ -1,0 +1,192 @@
+# Videos on /short-explanations/, newest first.
+# To add one, copy a block. The id is the part after watch?v= in the YouTube link.
+
+episodes:
+  - id: "A7FzjoseKqs"
+    title: "Free Food and Gift Cards"
+    date: 2023-11-20
+    length: "20:11"
+    about: "Two scams: stolen reward points that get resold for real money, and why gift card scams work."
+
+  - id: "ohPF0Y2ySlg"
+    title: "Even CISA Has a Listicle. You Won't Believe #5!"
+    date: 2023-10-27
+    length: "31:01"
+    about: "The top 10 things CISA says are misconfigured."
+
+  - id: "W61Y6Hf-9o8"
+    title: "A Reminder to Update"
+    date: 2023-10-09
+    length: "27:35"
+    about: "Why you need to update, using a WebP flaw as the example. Then, CISA's guide to Cybersecurity Awareness Month."
+
+  - id: "WzYRhnjWlRQ"
+    title: "Privacy Guides with Jonah Aragon"
+    date: 2023-09-08
+    length: "28:54"
+    about: "Jonah Aragon joins us with an update on Privacy Guides, a place to find privacy-focused tools."
+
+  - id: "Xal2lOf_RPo"
+    title: "Is Facebook Listening to You?"
+    date: 2023-09-01
+    length: "30:28"
+    about: "The signals that track you: your phone company, GPS, the web, app permissions, payments, and rewards cards."
+
+  - id: "OOyeqtLkPBo"
+    title: "The Cons with InfoSecSherpa"
+    date: 2023-07-30
+    length: "39:01"
+    about: "InfoSecSherpa is back to talk about security conferences, and why you may want to start with the smaller ones."
+
+  - id: "pyv34-W4-LE"
+    title: "It is Never DNS!"
+    date: 2023-07-22
+    length: "36:12"
+    about: "A very brief overview of DNS, and the joke about why it is never DNS, but often it is."
+
+  - id: "arVpHEuDfRs"
+    title: "We talk about CIA (Not that CIA)"
+    date: 2023-07-06
+    length: "20:03"
+    about: "Confidentiality, integrity, and availability: what they mean and how to start using them."
+
+  - id: "cB2Uo4KaJPc"
+    title: "What is TOTP (Time-based One Time Passwords)?"
+    date: 2023-06-10
+    length: "26:15"
+    about: "How randomness, hash functions, and the current time make the codes on your phone."
+
+  - id: "_q9rtgoLF8M"
+    title: ".Zip file or TLD"
+    date: 2023-06-01
+    length: "35:13"
+    about: "News: the .zip domain nightmare, HP printer updates, Section 230, and a KeePass vulnerability."
+
+  - id: "h4JhBt0Pjkw"
+    title: "Privacy, It's not over yet?"
+    date: 2023-05-12
+    length: "37:57"
+    about: "Yael Grauer returns to talk about data brokers, how to opt out, and whether it is worth it."
+
+  - id: "Nr0-CWXrQog"
+    title: "Is oAuth the Best Solution?"
+    date: 2023-04-22
+    length: "28:08"
+    about: "Tom explains what OAuth is, with the pros and cons of signing in with another account."
+
+  - id: "gasHBxEpaIo"
+    title: "Security Products that Don't Work"
+    date: 2023-04-05
+    length: "35:37"
+    about: "The security products you shouldn't buy, install, or use."
+
+  - id: "w7I6geirHnU"
+    title: "The Most Secure Messengers To Keep You Safe"
+    date: 2023-03-16
+    length: "32:31"
+    about: "The big players in secure messengers. Not to spoil the fun, but we both recommend Signal."
+
+  - id: "oL0S977tvoE"
+    title: "VPNs with Yael Grauer"
+    date: 2023-03-02
+    length: "33:52"
+    about: "Yael Grauer discusses her VPN research for Consumer Reports."
+
+  - id: "JrUuU--6GlU"
+    title: "Are All Web Browsers the Same?"
+    date: 2023-02-23
+    length: "35:02"
+    about: "Which browsers to use, which to avoid, and how to think about extensions."
+
+  - id: "t_uoFuMAtrs"
+    title: "VPNs"
+    date: 2023-02-16
+    length: "33:43"
+    about: "What a VPN is, what it isn't, and whether you should use one."
+
+  - id: "hWoy5SPC830"
+    title: "InfoSecSherpa: The Need for Certs?"
+    date: 2023-02-09
+    length: "40:52"
+    about: "InfoSecSherpa on entry level jobs that ask for a whole bunch of certificates and degrees."
+
+  - id: "zpI4GjqY_Ew"
+    title: "Multi Factor Authentication"
+    date: 2023-02-02
+    length: "44:51"
+    about: "The different factors, from email and SMS codes to push, authenticator apps, and security keys."
+
+  - id: "evy-8W0GQ3g"
+    title: "Passwords: What are They Good For?"
+    date: 2023-01-26
+    length: "32:32"
+    about: "Reusing passwords, password schemes, password managers, and weird password rules."
+
+  - id: "bY0622NQRvk"
+    title: "LastPass Breach"
+    date: 2023-01-05
+    length: "34:16"
+    about: "We have recommended LastPass in the past. Then came the breach that lost user vaults."
+
+  - id: "Qw2xJ7EsEx0"
+    title: "Backup"
+    date: 2022-12-30
+    length: "29:49"
+    about: "Any new project starts with a backup. First, figure out what you need to back up."
+
+  - id: "f6TTvYSNZ9I"
+    title: "Hello World"
+    date: 2022-11-12
+    length: "25:15"
+    about: "Our first episode: why we moved, and what we planned to do with the show."
+
+shorts:
+  - id: "8663MYMAHIs"
+    title: "The right path to privacy?"
+    date: 2023-09-08
+    length: "0:11"
+
+  - id: "TDYTOhbJQts"
+    title: "Is Facebook listening to you?"
+    date: 2023-09-02
+    length: "0:24"
+
+  - id: "4U0nkyrd3P0"
+    title: "It’s always DNS"
+    date: 2023-07-22
+    length: "0:15"
+
+  - id: "IcbiCk5kYzE"
+    title: "Guess Tom’s age"
+    date: 2023-07-22
+    length: "0:15"
+
+  - id: "faUiT3gFGw8"
+    title: "Do I know what the CIA triad stands for?"
+    date: 2023-07-06
+    length: "0:13"
+
+  - id: "7bRm-nhXptc"
+    title: "How much is your data worth? Apparently $.20."
+    date: 2023-05-14
+    length: "0:16"
+
+  - id: "wcx26WiWIu0"
+    title: "Only $0.20 to get Tom’s data"
+    date: 2023-05-14
+    length: "0:20"
+
+  - id: "WrwzkLSxJV4"
+    title: "Tom professes his love for google+"
+    date: 2023-04-22
+    length: "0:18"
+
+  - id: "O5kYre2PfbI"
+    title: "Does free credit monitoring work?"
+    date: 2023-04-06
+    length: "0:26"
+
+  - id: "rMyytwSGb0s"
+    title: "Just use Signal"
+    date: 2023-03-18
+    length: "0:27"
